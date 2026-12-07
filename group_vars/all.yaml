@@ -1,9 +1,9 @@
-MONGODB_HOST: mongodb-{{ env }}.daws86s.fun # mongodb-dev.daws86s.fun
-REDIS_HOST: redis-{{ env }}.daws86s.fun
-CATALOGUE_HOST: catalogue.backend-alb-{{ env }}.daws86s.fun
-CART_HOST: cart.backend-alb-{{ env }}.daws86s.fun
-USER_HOST: user.backend-alb-{{ env }}.daws86s.fun
-RABBITMQ_HOST: rabbitmq-{{ env }}.daws86s.fun
-MYSQL_HOST: mysql-{{ env }}.daws86s.fun
-SHIPPING_HOST: shipping.backend-alb-{{ env }}.daws86s.fun
-PAYMENT_HOST: payment.backend-alb-{{ env }}.daws86s.fun
+MONGODB_HOST: mongodb-{{ env }}.aworhwell.shop # mongodb-dev.aworhwell.shop
+REDIS_HOST: redis-{{ env }}.aworhwell.shop
+CATALOGUE_HOST: catalogue-{{ env }}.aworhwell.shop
+CART_HOST: cart-{{ env }}.aworhwell.shop
+USER_HOST: user-{{ env }}.aworhwell.shop
+RABBITMQ_HOST: rabbitmq-{{ env }}.aworhwell.shop
+MYSQL_HOST: mysql-{{ env }}.aworhwell.shop
+SHIPPING_HOST: shipping-{{ env }}.aworhwell.shop
+PAYMENT_HOST: payment-{{ env }}.aworhwell.shop
